@@ -1,0 +1,19 @@
+.zaobljenaSlika img {
+	width: 200px;
+	border-radius: 20px;
+}
+.podvucenTekst {
+	text-decoration: underline;
+}
+.obojenTekst {
+	color: goldenrod;
+}
+.facebookProfil img {
+	width: 80px;
+}
+.aquaPozadina {
+	background-color: aqua;
+}
+.centriranText {
+	text-align: center;
+}
